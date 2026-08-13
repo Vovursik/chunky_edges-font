@@ -1,4 +1,4 @@
-![Aseprite](https://img.shields.io/badge/Aseprite-ffffff?style=for-the-badge&logo=aseprite&logoColor=2a2a2a)
+![Aseprite](https://img.shields.io/badge/Aseprite-ffffff?style=flat-square&logo=aseprite&logoColor=2a2a2a)
 
 # Chunky Edges
 
