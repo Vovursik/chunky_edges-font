@@ -1,0 +1,6 @@
+{
+  "type": "module",
+  "dependencies": {
+    "fonteditor-core": "^2.6.3"
+  }
+}
